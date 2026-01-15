@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="38" viewBox="0 0 1200 38" role="img" aria-label="Violet signal divider">
 <path d="M0 19H515L532 6H555L571 32H590L607 19H1200" fill="none" stroke="#6D28D9" stroke-width="2"/>
-<circle cx="607" cy="19" r="4" fill="#A78BFA"/><circle cx="555" cy="6" r="3" fill="#8B5CF6"/><circle cx="532" cy="6" r="3" fill="#8B5CF6"/>
+<circle r="4" fill="#E9D5FF"><animateMotion dur="4s" repeatCount="indefinite" path="M0 19H515L532 6H555L571 32H590L607 19H1200"/><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="607" cy="19" r="4" fill="#A78BFA"><animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="555" cy="6" r="3" fill="#8B5CF6"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="532" cy="6" r="3" fill="#8B5CF6"><animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/></circle>
 </svg>
