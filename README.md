@@ -1,33 +1,24 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-dark.svg" alt="catzDev — Full-stack developer banner" width="100%" />
-</picture>
-
-<br />
-
-<a href="https://official-personal-profile.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=B896FF&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Full-Stack+Developer+%E2%80%A2+Co-Founder+%40+Alza.Net+Solutions;Backend+Focus%3A+Java+%26+Spring+Boot;Secure+APIs+%E2%80%A2+Maintainable+Architecture+%E2%80%A2+PostgreSQL" alt="Typing SVG" />
-</a>
+<img src="assets/hero.svg" width="100%" alt="catzDev — Full-stack developer console banner" />
 
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caturza-jhayr-b51b6538b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white)](https://official-personal-profile.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-catzdevw-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/catzdevw)
+[![Portfolio](https://img.shields.io/badge/Portfolio-06110c?style=for-the-badge&logo=vercel&logoColor=4ade80)](https://official-personal-profile.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-catzdevw-0f7a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/catzdevw)
 
 <p>
   <a href="#-about-me">About</a> •
   <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#%EF%B8%8F-full-stack-approach">Architecture</a> •
-  <a href="#-github-activity">Activity</a>
+  <a href="#%EF%B8%8F-architecture">Architecture</a> •
+  <a href="#-featured-projects">Projects</a> •
+  <a href="#-activity">Activity</a>
 </p>
 
 </div>
 
-<img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
+<img src="assets/divider.svg" width="100%" alt="Circuit divider" />
 
 ## 💫 About Me
 
@@ -35,13 +26,12 @@
 >
 > My current focus is **backend development using Java and Spring Boot**, with an emphasis on secure APIs, maintainable architecture, and relational databases.
 
-
-<img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
+<img src="assets/divider.svg" width="100%" alt="Circuit divider" />
 
 ## 💻 Tech Stack
 
 <details open>
-<summary><b>🧱 Backend, APIs & Databases</b> — Java, Spring Boot, PostgreSQL & more</summary>
+<summary><b>🧱 Backend, APIs &amp; Databases</b> — Java, Spring Boot, PostgreSQL &amp; more</summary>
 <br />
 
 ![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -59,7 +49,7 @@
 </details>
 
 <details open>
-<summary><b>🎨 Frontend & UI</b> — React, TypeScript, Tailwind CSS & Vite</summary>
+<summary><b>🎨 Frontend &amp; UI</b> — React, TypeScript, Tailwind CSS &amp; Vite</summary>
 <br />
 
 ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
@@ -73,8 +63,8 @@
 
 </details>
 
-<details open>
-<summary><b>🛠️ Engineering, CI/CD & Tooling</b> — Docker, GitHub Actions & Postman</summary>
+<details>
+<summary><b>🛠️ Engineering, CI/CD &amp; Tooling</b> — Docker, GitHub Actions &amp; Postman</summary>
 <br />
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -85,19 +75,9 @@
 
 </details>
 
-<img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
+<img src="assets/divider.svg" width="100%" alt="Circuit divider" />
 
-## ⚙️ Full-Stack Approach
-
-<div align="center">
-  <img src="./assets/architecture.svg" alt="Animated full-stack architecture diagram: React + TypeScript to Java + Spring Boot to PostgreSQL" width="100%" />
-</div>
-
-<br />
-
-<details open>
-<summary><b>📐 Layer-by-Layer Breakdown</b> — click to expand/collapse</summary>
-<br />
+## ⚙️ Architecture
 
 - **Frontend:** React, TypeScript, Vite — responsive interfaces and API integration.
 - **Backend:** Java, Spring Boot — REST APIs and Controller–Service–Repository architecture.
@@ -105,9 +85,55 @@
 - **Database:** PostgreSQL, Spring Data JPA, Hibernate — relational modeling and persistence.
 - **Engineering:** Maven, Git, GitHub Actions, Docker and Postman — build automation, CI/CD, containerization and API testing.
 
+<img src="assets/divider.svg" width="100%" alt="Circuit divider" />
+
+## 🚀 Featured Projects
+
+<details open>
+<summary><b>SakloloPH</b> — Disaster Relief Coordination System</summary>
+<br />
+
+A full-stack system for coordinating assistance requests and administrative relief workflows.
+
+- Resident and administrator access
+- Assistance request submission and status tracking
+- REST API and relational database integration
+
+[![View Repository](https://img.shields.io/badge/View_Repository-06110c?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/catzdevw/Saklolo-PH-v.2)
+
 </details>
 
-<img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
+<details>
+<summary><b>TAPOST</b> — NFC Business Card Platform</summary>
+<br />
+
+An NFC-enabled digital profile and smart business card platform built with React, TypeScript, Java, Spring Boot, and PostgreSQL.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-06110c?style=for-the-badge&logo=github&logoColor=4ade80)](https://github.com/catzdevw/TapostNFC)
+
+</details>
+
+<details>
+<summary><b>ONE TALIBON</b> — Municipal Intra-Office System (Civic Tech)</summary>
+<br />
+
+Frontend contributions to a municipal intra-office system built with React, TypeScript, PHP, and Laravel, focusing on user interface and workspace refinement.
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="Circuit divider" />
+
+## 📊 Activity
 
 
+<a href="https://github.com/catzdevw">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=catzdevw&hide_border=true&background=040907&stroke=16382a&ring=4ade80&fire=ef4444&currStreakLabel=4ade80&sideLabels=bbf7d0&currStreakNum=ffffff&sideNums=4ade80&dates=3f7a5a" alt="GitHub Streak Stats" />
+</a>
 
+<br /><br />
+
+<a href="https://github.com/catzdevw">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=catzdevw&bg_color=040907&color=bbf7d0&line=4ade80&point=ef4444&area=true&area_color=22c55e&hide_border=true" alt="GitHub Activity Graph" width="100%" />
+</a>
+
+</div>
