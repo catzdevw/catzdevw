@@ -123,11 +123,5 @@ Frontend contributions to a municipal intra-office system built with React, Type
 
 <img src="assets/divider.svg" width="100%" alt="Circuit divider" />
 
-## 📊 Activity
-
-
-<a href="https://github.com/catzdevw">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=catzdevw&hide_border=true&background=040907&stroke=16382a&ring=4ade80&fire=ef4444&currStreakLabel=4ade80&sideLabels=bbf7d0&currStreakNum=ffffff&sideNums=4ade80&dates=3f7a5a" alt="GitHub Streak Stats" />
-</a>
 
 
