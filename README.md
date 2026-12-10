@@ -109,13 +109,6 @@
 
 <img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/catzdevw">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=catzdevw&theme=radical&hide_border=true&background=0B0913&stroke=352446&ring=B896FF&fire=C4A3FF&currStreakLabel=B896FF&sideLabels=F6F3FF&dates=B8AFC8" alt="GitHub Streak Stats" />
-</a>
 
 <br /><br />
 
