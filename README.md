@@ -110,12 +110,4 @@
 <img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
 
 
-<br /><br />
 
-<a href="https://github.com/catzdevw">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=catzdevw&bg_color=0B0913&color=B896FF&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%" />
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:B896FF&height=100&section=footer" alt="Animated footer wave" width="100%" />
