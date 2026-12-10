@@ -35,19 +35,6 @@
 >
 > My current focus is **backend development using Java and Spring Boot**, with an emphasis on secure APIs, maintainable architecture, and relational databases.
 
-<details open>
-<summary><b>⚡ Quick Profile Snapshot</b> — click to toggle</summary>
-<br />
-
-| Area | Details |
-| :--- | :--- |
-| **Role** | Full-Stack Developer & Co-Founder @ **Alza.Net Solutions** |
-| **Team** | Small agile startup (< 5 people) building practical digital solutions |
-| **Primary Focus** | Backend engineering with **Java** & **Spring Boot** |
-| **Core Priorities** | Secure APIs, maintainable architecture, and relational databases |
-| **Timezone** | Philippines (`UTC+08`) |
-
-</details>
 
 <img src="./assets/divider.svg" alt="Animated violet signal divider" width="100%" />
 
